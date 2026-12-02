@@ -7,7 +7,7 @@
 I design and ship software used in healthcare, housing, and community products.  
 M.S. Information Systems, Pace University · six years building full-stack systems, mobile apps, and AI-enabled platforms.
 
-[bobmutwalib.com](https://bobmutwalib.com) · [LinkedIn](https://www.linkedin.com/in/mutwalib) · [Email](mailto:bob.mutwalib@pace.edu)
+[bobmutwalib.com](https://bobmutwalib.com) · [LinkedIn](https://www.linkedin.com/in/mutwalib) · [ORCID](https://orcid.org/0009-0008-3030-5397) · [Email](mailto:bob.mutwalib@pace.edu)
 
 </div>
 
