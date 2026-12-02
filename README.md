@@ -5,7 +5,6 @@
 **Software engineer · Data scientist**
 
 I design and ship software used in healthcare, housing, and community products.  
-M.S. Information Systems, Pace University · six years building full-stack systems, mobile apps, and AI-enabled platforms.
 
 [bobmutwalib.com](https://bobmutwalib.com) · [LinkedIn](https://www.linkedin.com/in/mutwalib) · [ORCID](https://orcid.org/0009-0008-3030-5397) · [Email](mailto:bob.mutwalib@pace.edu)
 
@@ -28,13 +27,8 @@ M.S. Information Systems, Pace University · six years building full-stack syste
 
 **Application** — Spring Boot, .NET, FastAPI, React, Next.js, React Native
 
-**Data and infrastructure** — PostgreSQL, Docker, AWS
+**Data and infrastructure** — PostgreSQL, Docker, AWS, MySQL
 
-## Now
-
-Working through system design and data structures in public, and applying graduate work in data mining and information systems to products that have to hold up outside the lab.
-
-- [Data structures](https://github.com/mutwalib/Data-structures-with-mutwalib)
 
 ## Background
 
